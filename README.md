@@ -46,3 +46,13 @@ The scripts are used in sequential order:
 1. [`format_input_for_synteny.sh`](synteny/format_input_for_synteny.sh)
 2. [`synteny_anchors.sh`](synteny/synteny_anchors.sh)
 
+## rDNA analysis
+
+1. ['barrnap.sh'](rDNA_analysis/barrnap.sh)
+
+## TE analysis
+
+1. ['infer_distance_threshold.py'](te_analysis/infer_distance_threshold.py)
+2. ['plotTEphylo_get_origin.py'](te_analysis/plotTEphylo_get_origin.py)
+3. ['te_origin_lowmem.py'](te_analysis/te_origin_lowmem.py)
+
