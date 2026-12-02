@@ -35,3 +35,14 @@ The following scripts and Jupyter notebooks are used:
 
 The final output consists of genomic intervals representing the
 estimated boundaries of horizontally acquired DNA regions.
+
+## Synteny analysis
+
+Scripts used for preparing input files and identifying syntenic anchors
+are located in the `synteny/` directory.
+
+The scripts are used in sequential order:
+
+1. [`format_input_for_synteny.sh`](synteny/format_input_for_synteny.sh)
+2. [`synteny_anchors.sh`](synteny/synteny_anchors.sh)
+
