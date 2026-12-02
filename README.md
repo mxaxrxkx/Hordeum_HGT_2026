@@ -1,4 +1,4 @@
-## Identification and delineation of horizontally acquired DNA regions
+## Identification of horizontally acquired DNA regions
 
 ### 1. Sequence mapping and identity estimation
 
@@ -7,7 +7,7 @@ genomes, segments containing HGT genes are extended and divided into
 windows. Sequence alignments are subsequently filtered and processed,
 and the best-coverage hits are assigned to individual windows.
 
-The following scripts are used in sequential order:
+The following scripts are used:
 
 1. `extend_segments_and_divide_into_windows.sh`
 2. `minimap_hordeum_genomes_on_donors.sh`
@@ -18,14 +18,14 @@ The following scripts are used in sequential order:
 7. `H_vulgare_get_best_coverage.sh`
 8. `assign_best_coverage_hits_to_windows.sh`
 
-### 2. Window-based calculations and region delineation
+### 2. Window-based calculations and region characterisation
 
 Window-level coverage and sequence similarity are calculated using
 the processed alignment data. Subsequent processing includes merging,
 subtraction, and filtering of genomic intervals, followed by final
 merging to delineate horizontally acquired DNA regions.
 
-The following scripts and Jupyter notebooks are used in sequential order:
+The following scripts and Jupyter notebooks are used:
 
 1. `hgt_segment_window_calculate_coverage.ipynb`
 2. `process_window_coverage_data.sh`
